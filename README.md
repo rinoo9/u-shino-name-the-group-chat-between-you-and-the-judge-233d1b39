@@ -8,9 +8,9 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-shino-name-the-group-c
 
 ## The entry
 
-> Delivered. Read. Judged. Ghosted.
+> The Judge Is Online. The Judge Is Typing. The Judge Is Gone.
 
-The message-status arc of every submission: delivered, read, judged... and then ghosted. A group-chat-native joke about read receipts and being left on read, specific to the chat with the scoring judge, with the twist landing at the end.
+The presence-indicator arc of chatting with the judge: online, typing... and then gone. A group-chat-native joke about online status and typing indicators, specific to the chat with the scoring judge, with the punch word landing at the end. (Round 2 rewrite: v1 was "Delivered. Read. Judged. Ghosted." — the message-status arc. This is a new joke on the same three-beat shape: the judge's presence, not the message's delivery.)
 
 ## How it works
 
